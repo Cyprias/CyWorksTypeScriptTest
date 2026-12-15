@@ -1,0 +1,4 @@
+{
+	"name": "TypeScriptTest",
+	"main": "dist\\main.js"
+}

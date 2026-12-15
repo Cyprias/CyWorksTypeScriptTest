@@ -1,0 +1,6 @@
+<?xml version='1.0'?>
+<view icon='8713' title='Hello World' width='100' height='40'>
+	<control progid='DecalControls.FixedLayout' clipped=''>
+		<control progid="DecalControls.PushButton" name="btnHello" left="0" top="0" width="100" height="20" text="Hello" />
+	</control>
+</view>
